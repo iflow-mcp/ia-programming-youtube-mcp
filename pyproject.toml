@@ -1,5 +1,5 @@
 [project]
-name = "mcp-youtube"
+name = "iflow-mcp_ia-programming_youtube-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -25,3 +25,6 @@ dependencies = [
     "youtube-search>=2.1.2",
     "youtube-transcript-api==0.6.3",
 ]
+
+[project.scripts]
+iflow-mcp-ia-programming-youtube-mcp = "server:main"
